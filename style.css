@@ -1,0 +1,299 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pacifico&family=Sekuya&display=swap');
+
+
+
+
+body{background-color: rgb(238, 238, 245);
+
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+
+
+
+header {
+    background-color:rgb(255, 255, 255);
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 15px 50px;
+    text-decoration: none;
+    color: red; 
+    font-size: large;
+}
+header img{
+    width: 80px;
+    height: 80px;
+}
+
+header h1 {
+    
+    color:red;
+}
+
+nav { display: flex;
+    gap: 50px;
+    
+    font-weight: 600; 
+
+}
+nav a {
+    text-decoration: none;
+    color: red;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+    padding-bottom: 5px;
+    font-weight: bold;
+}
+nav a:hover{ 
+    
+    box-shadow: inset;
+    color:rgb(204, 203, 203);
+    border-radius: 4px;
+}   
+
+
+#font
+{
+    width: 100%; 
+    background-image: url(https://images.pexels.com/photos/15010307/pexels-photo-15010307.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+   border-radius: 10px;
+}
+
+.princi{
+    font-size: xx-large;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    color: #FFFFFF;
+    padding: 2.5rem;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    justify-items: center;
+} 
+
+        
+   
+    
+.hero h2
+{color: red;
+display: inline;
+  background: linear-gradient(transparent 60%, #ffd54f 60%);
+  
+
+}
+.tarjeta{
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(0, 0,0,0.1);
+    border-radius: 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.tarjeta:hover{
+    transition:0.3s ;
+    transform: translateY(-5px)
+}
+
+
+.hero img {
+    object-fit: cover   ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: auto;
+    width: 280px;;
+    height: 250px;  
+    margin: 10px;
+    border-radius: 20px;
+    
+}
+.menu h2 {
+    margin: 20px;
+    color: red;
+}
+.menu p {
+    font-size: large;
+    max-width: 400px;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+
+
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;}
+
+#map{
+    border-radius: 10px;
+    width: 20%;
+    justify-content: center;
+}
+
+footer{
+    background-color: red;
+    height: 7vh;
+    text-align: center;
+    color: white;
+    
+    
+    
+}
+
+.About{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.About img{
+    width: 300px;
+    height: 500px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.About p{
+    max-width: 500px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+#reserva{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+}
+
+.formulario input{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #c72a2a;
+}
+
+#map{
+    border-radius: 15px;
+    width: 100%;
+    max-width: 600px;
+}
+
+@media (max-width: 1024px) {
+    .menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 15px 20px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #font {
+        height: 40vh;
+    }
+
+    .princi {
+        font-size: large;
+        text-align: center;
+    }
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+    }
+
+    .About {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .About img {
+        width: 100%;
+        height: auto;
+    }
+
+    .About p {
+        max-width: 100%;
+    }
+
+    .formulario {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    header img {
+        width: 60px;
+        height: 60px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .princi h2 {
+        font-size: 18px;
+    }
+
+    .menu p {
+        font-size: 14px;
+    }
+
+    .info {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
