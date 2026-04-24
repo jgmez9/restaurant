@@ -197,8 +197,12 @@ footer{
     border-radius: 8px;
     border: 1px solid #c72a2a;
 }
-
-#map{
+.formulario
+{padding: 10px;
+border-radius: 8px;
+border: 1px solid #c72a2a;
+}
+ #map{
     border-radius: 15px;
     width: 100%;
     max-width: 600px;
